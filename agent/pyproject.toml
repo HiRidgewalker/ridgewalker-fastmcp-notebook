@@ -1,0 +1,7 @@
+[project]
+name = "agent"
+version = "0.1.0"
+description = "CLI agent with an MCP client and an OpenAI-compatible host loop"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = ["fastmcp>=4.2.6", "openai>=3.60.0", "python-dotenv>=1.2.4"]
